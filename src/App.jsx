@@ -1,6 +1,7 @@
 import { CardProducto } from "./components/CardProducto";
 import { Contador } from "./components/Contador";
 import { HolaMundo } from "./components/HolaMundo";
+import { MyRoutes } from "./routers/route";
 
 function App() {
   const frutas = ["manzana", "banana", "peras"];
@@ -24,6 +25,7 @@ function App() {
   ];
   return (
     <div className="bg-black h-screen text-white">
+      <MyRoutes />
       <HolaMundo />
       <Contador />
       {frutas.map((item, index) => {
